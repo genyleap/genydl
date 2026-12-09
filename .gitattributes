@@ -1,0 +1,23 @@
+# GitHub Linguist: Languages describes the native desktop application.
+# Keep production C++, C++ modules, QML and native macOS integration.
+src/**/*.cpp linguist-language=C++
+src/**/*.cppm linguist-language=C++
+src/**/*.h linguist-language=C++
+src/**/*.h.in linguist-language=C++
+src/**/*.mm linguist-language=Objective-C++
+ui/**/*.qml linguist-language=QML
+
+# Exclude ancillary components from the language breakdown only.
+# These files remain tracked, searchable and part of their normal builds.
+/browser-extension/** linguist-detectable=false
+/ui/utils.js linguist-detectable=false
+/scripts/** linguist-detectable=false
+/tests/** linguist-detectable=false
+/.github/** linguist-detectable=false
+/docs/** linguist-detectable=false
+/release-notes/** linguist-detectable=false
+/packaging/** linguist-detectable=false
+/properties/** linguist-detectable=false
+/resources/** linguist-detectable=false
+/translations/** linguist-detectable=false
+/CMakeLists.txt linguist-detectable=false
